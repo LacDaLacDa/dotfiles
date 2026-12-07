@@ -8,6 +8,8 @@ go = "1.27"
 "gofumpt" = "latest"
 "air" = "latest"
 # node
-node = "26.10.0"
+node = "24"
+biome = "latest"
 # python
-python = "3.14"
+python = "3.13"
+uv = "latest"

@@ -4,6 +4,7 @@
   ignorecase = false
 {{- if eq .chezmoi.os "windows" }}
   sshCommand = C:/Windows/System32/OpenSSH/ssh.exe
+  longpaths = true
 {{- end }}
 [push]
   default = simple
@@ -38,9 +39,10 @@
   edit-unmerged = "!f() { git ls-files --unmerged | cut -f2 | sort -u ; }; vim `f`"
   # add conflicted file on merge
   add-unmerged = "!f() { git ls-files --unmerged | cut -f2 | sort -u ; }; git add `f`"
+  wt = worktree
 
 [user]
-  name = "Hieu Nguyen"
+  name = {{ .name }}
   email = {{ .email }}
 {{- if .is_sign_commit }}
   signingkey = "010027B4551F7552"
