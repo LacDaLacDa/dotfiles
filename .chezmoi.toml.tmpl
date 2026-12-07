@@ -1,0 +1,10 @@
+{{- $name := promptString "Git name" -}}
+{{- $email := promptString "Git email" -}}
+{{- $is_sign_commit := promptBool "Is sign commit" false -}}
+{{- $windows_username := promptString "Windows username" -}}
+
+[data]
+name = {{ $name | quote }}
+email = {{ $email | quote }}
+is_sign_commit = {{ $is_sign_commit }}
+windows_username = {{ $windows_username | quote }}
