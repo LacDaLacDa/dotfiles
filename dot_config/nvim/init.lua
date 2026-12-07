@@ -378,6 +378,31 @@ require("lazy").setup({
 				vim.lsp.enable("lua_ls")
 			end
 
+			-- typescript + angular
+			if vim.fn.executable("vtsls") == 1 and vim.fn.executable("ngserver") == 1 then
+				vim.lsp.config("vtsls", {
+					settings = {
+						vtsls = {
+							autoUseWorkspaceTsdk = true,
+							tsserver = {
+								globalPlugins = {
+									{
+										name = "@angular/language-server",
+										location = mason_path,
+										enableForWorkspaceTypeScriptVersions = false,
+									},
+								},
+							},
+						},
+						typescript = {
+							updateImportsOnFileMove = { enabled = "always" },
+						},
+					},
+				})
+				vim.lsp.enable("vtsls")
+				vim.lsp.enable("angularls")
+			end
+
 			-- golang
 			if vim.fn.executable("gopls") == 1 then
 				-- import and formatting

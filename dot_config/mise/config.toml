@@ -10,6 +10,7 @@ go = "1.27"
 # node
 node = "24"
 biome = "latest"
+"npm:@vtsls/language-server" = "latest"
 # python
 python = "3.13"
 uv = "latest"
