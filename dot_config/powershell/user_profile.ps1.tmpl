@@ -26,10 +26,12 @@ Invoke-Expression (& { (zoxide init powershell | Out-String) })
 (&mise activate pwsh) | Out-String | Invoke-Expression
 
 # make neovim regconize .config
-$Env:XDG_CONFIG_HOME = "$env:USERPROFILE\.config"
+$env:XDG_CONFIG_HOME = "$env:USERPROFILE\.config"
+$env:EDITOR = "nvim"
+$env:VISUAL = "nvim"
 
 # update PATH
-$Env:PATH += "C:\Users\{{- .windows_username }}\.local\bin"
+$env:PATH += "C:\Users\{{- .windows_username }}\.local\bin"
 
 Set-Alias g git
 Set-Alias vi nvim
