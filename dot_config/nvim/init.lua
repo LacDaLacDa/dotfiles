@@ -447,6 +447,17 @@ require("lazy").setup({
 				vim.lsp.enable("gopls")
 			end
 
+			if vim.fn.executable("pernavigator") == 1 then
+				vim.lsp.config("pernavigator", {
+					settings = {
+						perlPath = "perl",
+						enableWarnings = true,
+						perlcriticEnabled = true,
+					},
+				})
+				vim.lsp.enable("pernavigator")
+			end
+
 			-- Global mappings.
 			-- See `:help vim.diagnostic.*` for documentation on any of the below functions
 			vim.keymap.set("n", "<leader>e", vim.diagnostic.open_float, { desc = "Show Diagnostic Float" })

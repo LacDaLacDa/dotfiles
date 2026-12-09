@@ -1,16 +1,22 @@
 [tools]
 # lua
 stylua = "latest"
+
 # go
 go = "1.27"
 "go:golang.org/x/tools/gopls" = "latest"
 "go:golang.org/x/tools/cmd/goimports"= "latest"
 "gofumpt" = "latest"
 "air" = "latest"
+
 # node
 node = "24"
 biome = "latest"
 "npm:@vtsls/language-server" = "latest"
+
 # python
 python = "3.13"
 uv = "latest"
+
+# perl
+":github:bscan/PerlNavigator" = "latest"
