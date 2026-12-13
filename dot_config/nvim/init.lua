@@ -447,15 +447,19 @@ require("lazy").setup({
 				vim.lsp.enable("gopls")
 			end
 
-			if vim.fn.executable("pernavigator") == 1 then
-				vim.lsp.config("pernavigator", {
+			if vim.fn.executable("perlnavigator") == 1 then
+				vim.lsp.config("perlnavigator", {
 					settings = {
-						perlPath = "perl",
-						enableWarnings = true,
-						perlcriticEnabled = true,
+						perlnavigator = {
+							perlPath = "perl",
+							enableWarnings = true,
+							perltidyProfile = "",
+							perlcriticProfile = "",
+							perlcriticEnabled = true,
+						},
 					},
 				})
-				vim.lsp.enable("pernavigator")
+				vim.lsp.enable("perlnavigator")
 			end
 
 			-- Global mappings.
