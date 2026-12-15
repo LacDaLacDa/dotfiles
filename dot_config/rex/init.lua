@@ -30,5 +30,5 @@ rex.bind("ctrl+shift+k", "pane.resize", { direction = "up" })
 rex.bind("ctrl+shift+l", "pane.resize", { direction = "right" })
 
 -- activate vi mode (allow copy) (not working)
-rex.bind("ctrl+a>[", "pane.copy_mode")
+rex.bind("ctrl+a>[", "pane.copy_mode.enter")
 
