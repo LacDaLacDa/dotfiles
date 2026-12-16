@@ -20,3 +20,6 @@ uv = "latest"
 
 # perl
 "npm:perlnavigator-server" = "latest"
+
+# java
+java = "21"
