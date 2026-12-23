@@ -31,7 +31,7 @@ $env:EDITOR = "nvim"
 $env:VISUAL = "nvim"
 
 # update PATH
-$env:PATH += "C:\Users\{{- .windows_username }}\.local\bin"
+$env:PATH += ";C:\Users\{{- .windows_username }}\.local\bin"
 
 Set-Alias g git
 Set-Alias vi nvim
