@@ -623,6 +623,11 @@ require("lazy").setup({
 	{
 		"terror/just-lsp",
 	},
+	{
+		"hxueh/beancount.nvim",
+		ft = "beancount",
+		opts = {},
+	},
 	-- file pickers
 	{
 		"stevearc/oil.nvim",
